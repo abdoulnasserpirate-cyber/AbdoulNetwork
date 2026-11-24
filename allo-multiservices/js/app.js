@@ -127,6 +127,42 @@
     });
   }
 
+  /* ---------- Halo qui suit le curseur sur les tuiles ---------- */
+  if (window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+    doc.querySelectorAll(".tile, .value").forEach(function (el) {
+      el.addEventListener("pointermove", function (e) {
+        var r = el.getBoundingClientRect();
+        el.style.setProperty("--mx", (e.clientX - r.left) + "px");
+        el.style.setProperty("--my", (e.clientY - r.top) + "px");
+      });
+    });
+  }
+
+  /* ---------- Slider « bientôt » : flèches + points ---------- */
+  doc.querySelectorAll("[data-slider]").forEach(function (wrap) {
+    var track = wrap.querySelector(".slider");
+    var prev = wrap.querySelector(".prev");
+    var next = wrap.querySelector(".next");
+    var dotsWrap = wrap.querySelector(".slider__dots");
+    if (!track) return;
+    var items = Array.prototype.slice.call(track.children);
+    if (dotsWrap) dotsWrap.innerHTML = items.map(function () { return "<span></span>"; }).join("");
+    var dots = dotsWrap ? Array.prototype.slice.call(dotsWrap.children) : [];
+    function step() { return items[0] ? items[0].getBoundingClientRect().width + 16 : 300; }
+    function sync() {
+      var max = track.scrollWidth - track.clientWidth - 2;
+      if (prev) prev.disabled = track.scrollLeft <= 2;
+      if (next) next.disabled = track.scrollLeft >= max;
+      var i = Math.round(track.scrollLeft / step());
+      dots.forEach(function (d, j) { d.classList.toggle("is-active", j === Math.min(i, dots.length - 1)); });
+    }
+    if (prev) prev.addEventListener("click", function () { track.scrollBy({ left: -step(), behavior: "smooth" }); });
+    if (next) next.addEventListener("click", function () { track.scrollBy({ left: step(), behavior: "smooth" }); });
+    track.addEventListener("scroll", function () { window.requestAnimationFrame(sync); }, { passive: true });
+    window.addEventListener("resize", sync);
+    sync();
+  });
+
   /* ---------- Transition de page de repli (sans View Transitions) ---------- */
   var supportsVT = "CSSViewTransitionRule" in window;
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;

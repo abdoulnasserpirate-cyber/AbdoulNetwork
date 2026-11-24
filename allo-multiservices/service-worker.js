@@ -5,7 +5,7 @@
    - images : stale-while-revalidate
    Pensez à incrémenter VERSION à chaque mise en ligne d'une modification.
    ========================================================================== */
-const VERSION = "v1.0.0";
+const VERSION = "v2.0.0";
 const STATIC_CACHE = `allo-static-${VERSION}`;
 const RUNTIME_CACHE = `allo-runtime-${VERSION}`;
 const IMAGE_CACHE = `allo-images-${VERSION}`;
@@ -25,6 +25,7 @@ const PRECACHE = [
   "/js/app.js",
   "/js/motion.js",
   "/js/contact.js",
+  "/js/tarifs.js",
   "/js/pwa.js",
   "/assets/logo/logo-dark.webp",
   "/assets/logo/logo-light.webp",

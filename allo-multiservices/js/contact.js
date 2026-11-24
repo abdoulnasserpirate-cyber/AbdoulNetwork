@@ -58,7 +58,7 @@
 
   /* ---------- Validation ---------- */
   var messages = {
-    required: "Ce champ est nécessaire.",
+    required: "Ce champ est obligatoire.",
     phone: "Indiquez un numéro valide (8 chiffres, ex. 74 58 18 24).",
     select: "Choisissez une option."
   };

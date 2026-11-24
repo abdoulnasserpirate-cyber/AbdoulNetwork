@@ -16,7 +16,7 @@ const html = `<!doctype html><html><head><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,800&family=Manrope:wght@600;700&display=block" rel="stylesheet">
 <style>
   *{box-sizing:border-box;margin:0}
-  body{width:1200px;height:630px;overflow:hidden;background:#0A1F4D;font-family:Manrope,sans-serif;color:#fff;position:relative}
+  body{width:1200px;height:630px;overflow:hidden;background:#061433;font-family:Manrope,sans-serif;color:#fff;position:relative}
   .glow{position:absolute;width:900px;height:900px;right:-320px;top:-420px;background:radial-gradient(closest-side,rgba(30,74,158,.75),transparent)}
   .glow2{position:absolute;width:700px;height:700px;left:-300px;bottom:-460px;background:radial-gradient(closest-side,rgba(19,48,110,.9),transparent)}
   .grain{position:absolute;inset:0;opacity:.07;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
@@ -34,7 +34,7 @@ const html = `<!doctype html><html><head><meta charset="utf-8">
 <svg class="arc" viewBox="0 0 1200 630"><path d="M-20 560 C 300 640, 800 610, 1220 470"/></svg>
 <div class="block">
   <img class="logo" src="data:image/png;base64,${logo}">
-  <h1>Livraison express<br>dans tout <span>Maradi</span></h1>
+  <h1>Livraison, courses,<br>lessive et colis<br>dans tout <span>Maradi</span></h1>
   <div class="info"><span>7j/7</span><i></i><span>Dès 500 F</span><i></i><b>74 58 18 24</b></div>
 </div>
 </body></html>`;

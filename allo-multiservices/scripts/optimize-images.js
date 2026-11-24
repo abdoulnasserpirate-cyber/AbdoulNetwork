@@ -15,6 +15,20 @@ const PHOTOS = [
     extract: { left: 0, top: 466, width: 604, height: 362 },
     widths: [420, 604],
   },
+  {
+    // Agent qui emballe des colis : affiche « Colis en provenance du Nigeria »
+    name: 'colis',
+    src: 'src-assets/affiche-colis-nigeria.jpg',
+    extract: { left: 0, top: 210, width: 420, height: 650 },
+    widths: [420],
+  },
+  {
+    // Linge plié et fer à repasser : affiche « Lessive & Repassage »
+    name: 'lessive',
+    src: 'src-assets/affiche-lessive.jpg',
+    extract: { left: 650, top: 620, width: 430, height: 225 },
+    widths: [430],
+  },
 ];
 
 (async () => {

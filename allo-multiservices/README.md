@@ -11,7 +11,7 @@ offline.html, 404.html                    page hors connexion, page introuvable
 manifest.webmanifest, service-worker.js   PWA
 netlify.toml, robots.txt, sitemap.xml     déploiement et référencement
 css/   tokens.css (couleurs, typo), main.css (composants), motion.css (animations)
-js/    config.js (données), app.js (menu, header), motion.js, contact.js, pwa.js
+js/    config.js (données, tarifs), app.js (menu, header, slider), motion.js, tarifs.js (fenêtre des tarifs), contact.js, pwa.js
 assets/logo, assets/img, assets/icons, assets/og
 scripts/   outils Node (non nécessaires pour servir le site)
 src-assets/  fichiers sources (logo fourni, affiche, aperçu des icônes)
@@ -19,8 +19,9 @@ src-assets/  fichiers sources (logo fourni, affiche, aperçu des icônes)
 
 ## Modifier les informations
 
-Tout est dans `js/config.js` : numéros, numéro WhatsApp, adresse, disponibilité, tarif,
-et `servicesDomicile.actif` (mettre `false` masque la carte « Services à domicile » et l'option du formulaire).
+Tout est dans `js/config.js` : numéros, numéro WhatsApp, adresse, lieu de dépôt du linge, disponibilité,
+et **les tarifs de lessive et de repassage** (tableaux `lessive` et `repassage`). La fenêtre « Explorer les tarifs »
+et l'aperçu des prix sur l'accueil se mettent à jour automatiquement à partir de ces tableaux.
 
 Les pages contiennent aussi ces valeurs en dur, pour le référencement et l'aperçu WhatsApp.
 En cas de changement de numéro, faites aussi une recherche de `74 58 18 24` et `22774581824` dans les fichiers HTML.
@@ -80,8 +81,8 @@ node scripts/generate-og.js       # image de partage (nécessite Playwright)
 
 ## Photos
 
-Une seule photo réelle est disponible : le livreur, extraite de l'affiche officielle
-(720 px de large à l'origine, donc un peu douce sur grand écran). Pour un rendu net, demander au client :
+Les photos sont extraites des affiches officielles (livreur, agent qui emballe des colis, linge et fer à repasser).
+Elles sont en basse définition (720 à 1080 px de large). Pour un rendu net, demander au client :
 
 1. **Photo du livreur en haute définition** (fichier original de l'affiche, au moins 2000 px de large,
    cadrage horizontal, livreur + sac visibles) — pour l'accueil.
