@@ -5,7 +5,7 @@
    - images : stale-while-revalidate
    Pensez à incrémenter VERSION à chaque mise en ligne d'une modification.
    ========================================================================== */
-const VERSION = "v2.0.0";
+const VERSION = "v2.0.1";
 const STATIC_CACHE = `allo-static-${VERSION}`;
 const RUNTIME_CACHE = `allo-runtime-${VERSION}`;
 const IMAGE_CACHE = `allo-images-${VERSION}`;

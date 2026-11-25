@@ -3,4 +3,4 @@ Allow: /
 Disallow: /src-assets/
 Disallow: /scripts/
 
-Sitemap: https://DOMAINE/sitemap.xml
+Sitemap: https://allomultiservices.netlify.app/sitemap.xml
