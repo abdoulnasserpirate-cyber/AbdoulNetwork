@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "2429949a-6eea-4c20-9340-f6ffcb038459",
-  "currentRevision": "80ad282a-26d4-4331-bc8f-15d13cf223bd",
+  "currentRevision": "b8d399c4-323c-4fb3-97bb-966d5d016f49",
   "pendingChanges": false,
   "files": {
     "BRIEF.md": {
@@ -101,8 +101,8 @@
       "content": "/root/.cache/hyperframes/history/2429949a-6eea-4c20-9340-f6ffcb038459/blobs/44/44d4e8dcefebce0a13f5afa82aa270b0b19a1d3f82e434f92616010cee775dc4"
     },
     "index.html": {
-      "hash": "baa51769a762fecf89a6a0888e4dbc1d360bab3e4189ee516b76290b38f8057a",
-      "content": "/root/.cache/hyperframes/history/2429949a-6eea-4c20-9340-f6ffcb038459/blobs/ba/baa51769a762fecf89a6a0888e4dbc1d360bab3e4189ee516b76290b38f8057a"
+      "hash": "5edb8f6200b249ede414ad2f3c3439ff2a3bddda756a2bc444e020fa9c4df4f8",
+      "content": "/root/.cache/hyperframes/history/2429949a-6eea-4c20-9340-f6ffcb038459/blobs/5e/5edb8f6200b249ede414ad2f3c3439ff2a3bddda756a2bc444e020fa9c4df4f8"
     },
     "meta.json": {
       "hash": "820deb2ba7346504450411e736bedb3bcb3a6afe66b5ea3cd3f177b556a8ef50",
@@ -184,6 +184,10 @@
       "hash": "29ed0f8446f60eb3e5d1b4185f2dc56dd46dc1826a578a7540b24f3cc17f67b1",
       "content": "/root/.cache/hyperframes/history/2429949a-6eea-4c20-9340-f6ffcb038459/blobs/29/29ed0f8446f60eb3e5d1b4185f2dc56dd46dc1826a578a7540b24f3cc17f67b1"
     },
+    "snapshots/v2/contact-sheet.jpg": {
+      "hash": "b9edb6f0c143e3ec136c71201bc875e1d29231f1fa504bac1e221e083e0cbf26",
+      "content": "/root/.cache/hyperframes/history/2429949a-6eea-4c20-9340-f6ffcb038459/blobs/b9/b9edb6f0c143e3ec136c71201bc875e1d29231f1fa504bac1e221e083e0cbf26"
+    },
     "snapshots/v2/frame-00-at-1s.png": {
       "hash": "31a77e3e3690b92c34cb358e535448df731732d0d4987fa062a2fdfcbbaa9d2e",
       "content": "/root/.cache/hyperframes/history/2429949a-6eea-4c20-9340-f6ffcb038459/blobs/31/31a77e3e3690b92c34cb358e535448df731732d0d4987fa062a2fdfcbbaa9d2e"
@@ -195,10 +199,6 @@
     "snapshots/v2/frame-02-at-33s.png": {
       "hash": "0fc82598e2c4ec7afc93ff4cc4e1a91dd76702f8fd2a70261dbf2753ac62d525",
       "content": "/root/.cache/hyperframes/history/2429949a-6eea-4c20-9340-f6ffcb038459/blobs/0f/0fc82598e2c4ec7afc93ff4cc4e1a91dd76702f8fd2a70261dbf2753ac62d525"
-    },
-    "snapshots/v2/contact-sheet.jpg": {
-      "hash": "b9edb6f0c143e3ec136c71201bc875e1d29231f1fa504bac1e221e083e0cbf26",
-      "content": "/root/.cache/hyperframes/history/2429949a-6eea-4c20-9340-f6ffcb038459/blobs/b9/b9edb6f0c143e3ec136c71201bc875e1d29231f1fa504bac1e221e083e0cbf26"
     }
   },
   "revisions": {
@@ -320,6 +320,21 @@
         "snapshots/v2/frame-02-at-33s.png": {
           "before": null,
           "after": "/root/.cache/hyperframes/history/2429949a-6eea-4c20-9340-f6ffcb038459/blobs/0f/0fc82598e2c4ec7afc93ff4cc4e1a91dd76702f8fd2a70261dbf2753ac62d525"
+        }
+      }
+    },
+    "b8d399c4-323c-4fb3-97bb-966d5d016f49": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797110793462,
+      "endedAt": 1797110793463,
+      "files": {
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/2429949a-6eea-4c20-9340-f6ffcb038459/blobs/ba/baa51769a762fecf89a6a0888e4dbc1d360bab3e4189ee516b76290b38f8057a",
+          "after": "/root/.cache/hyperframes/history/2429949a-6eea-4c20-9340-f6ffcb038459/blobs/5e/5edb8f6200b249ede414ad2f3c3439ff2a3bddda756a2bc444e020fa9c4df4f8"
         }
       }
     }
@@ -828,23 +843,16 @@
   },
   "renders": {
     "latest": {
-      "id": "b8966eae-b40f-44c5-a2b5-6ce8f605a8fe",
-      "completedAt": 1797110396770,
+      "id": "fa8aed27-e8d3-4f21-8ad9-0fb6767c4878",
+      "completedAt": 1797111172827,
       "output": "/home/user/AbdoulNetwork/videos/infinall-promo/renders/infinall-pub-40s-master.mp4",
       "status": "completed",
-      "revision": "80ad282a-26d4-4331-bc8f-15d13cf223bd"
+      "revision": "b8d399c4-323c-4fb3-97bb-966d5d016f49"
     },
     "retainedRevisions": [
+      "b8d399c4-323c-4fb3-97bb-966d5d016f49",
       "80ad282a-26d4-4331-bc8f-15d13cf223bd"
     ]
   },
-  "pendingArtifactCleanup": [
-    {
-      "path": "/home/user/AbdoulNetwork/videos/infinall-promo/.hyperframes/artifacts/checks/2a4dce16-3caf-45de-a4c1-53621b3dd0a6.json",
-      "hash": "cdca157e291bfa5d20e4c3f92b309f648db687b93af5d2ff532a37229c6bb283",
-      "revision": "aa0d6660-443f-4f8e-8e8f-7aa30b2d514c",
-      "id": "2a4dce16-3caf-45de-a4c1-53621b3dd0a6",
-      "kind": "checks"
-    }
-  ]
+  "pendingArtifactCleanup": []
 }
